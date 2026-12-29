@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#071019">
-  <title>The Arcade — Three Hand-Built Browser Games</title>
-  <meta name="description" content="Entry guide to three hand-built browser games: Steel Bastion, Brambleguard and Halcyon Skies. Pick a door, press Play, and every control is explained.">
+  <title>The Arcade — Four Hand-Built Browser Games</title>
+  <meta name="description" content="Entry guide to four hand-built browser games: Steel Bastion, Brambleguard, Halcyon Skies and Crimson Perimeter. Pick a door, press Play, and every control is explained.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071019'/%3E%3Ccircle cx='32' cy='32' r='19' fill='%23f0c37a'/%3E%3Cpath d='M24 33h16v-4H24zM30 22h4v20h-4z' fill='%23071019'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -111,6 +111,7 @@
     .game.steel { --accent: #f0c37a; }
     .game.bramble { --accent: #8be0b0; }
     .game.halcyon { --accent: #8fd0ff; }
+    .game.crimson { --accent: #ff8170; }
     .note { max-width: 960px; margin: 26px auto 0; padding: 16px 20px 15px; border-radius: 16px; border: 1px solid rgba(95, 130, 150, 0.3); background: linear-gradient(180deg, rgba(11, 29, 43, 0.86), rgba(6, 17, 27, 0.9)); }
     .note h3 { margin: 0 0 8px; color: var(--gold); font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; }
     .note-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -147,9 +148,9 @@
 <body>
   <div class="page">
     <header class="masthead">
-      <div class="eyebrow"><span class="dot"></span> A SMALL ARCADE <span aria-hidden="true">·</span> THREE HAND-BUILT GAMES</div>
+      <div class="eyebrow"><span class="dot"></span> A SMALL ARCADE <span aria-hidden="true">·</span> FOUR HAND-BUILT GAMES</div>
       <h1>THE ARCADE</h1>
-      <p class="tagline">Three doors. Pick one and press Play.</p>
+      <p class="tagline">Four doors. Pick one and press Play.</p>
       <div class="intro">
         <span><b>No installs. No accounts. No network needed in-game.</b></span>
         <span>First-class iPad support: full touch controls, portrait/landscape layouts and home-screen web-app metadata.</span>
@@ -226,19 +227,42 @@
           </div>
         </div>
       </article>
+      <article class="game crimson" id="crimson-perimeter">
+        <a class="art" href="https://dong-xiao.github.io/crimson-perimeter/" aria-label="Play Crimson Perimeter">
+          <img src="https://dong-xiao.github.io/crimson-perimeter/screenshots/missions.png" alt="Crimson Perimeter mission select showing the five fronts" loading="lazy">
+        </a>
+        <div class="content">
+          <div class="kicker"><span class="num">04</span> REAL-TIME BASE COMMAND</div>
+          <h2>Crimson Perimeter</h2>
+          <p class="sub">Five fronts. One perimeter.</p>
+          <p>An original real-time strategy game: build a base, keep the power on, send automatic harvesters after ore, unlock Tech and roll armour across five iconic fronts — Bay Dawn by the bridge, Liberty Mall in Washington, Tinseltown, the City of Light and Red Square. Seven structures, five combat unit types, Rocket Batteries, Siege Mortars and scripted enemy waves make every push a fight for power, position and timing.</p>
+          <div class="chips"><span class="chip">5 fronts</span><span class="chip">7 structures</span><span class="chip">5 combat units + harvesters</span><span class="chip">tech gating</span><span class="chip">speed ½×–2×</span><span class="chip">keyboard + touch</span></div>
+          <div class="how">
+            <span class="how-title">How to enter</span>
+            <div class="how-row"><b>Choose a front:</b> Field Command opens on load. Clear a front to unlock the next; select a card and press <b>Deploy</b>.</div>
+            <div class="how-row"><b>Command:</b> left-click / tap a unit, then right-click / tap ground to move or an enemy to attack. <kbd>F</kbd> selects the army; <kbd>A</kbd> is attack-move; <kbd>S</kbd> stops; <kbd>C</kbd> centres on your base; arrow keys, edge-scroll, middle-drag and the tactical map pan the camera.</div>
+            <div class="how-row"><b>Build:</b> use Structures / Infantry / Vehicles, then place structures on open ground near your base. New units rally at the base front. <b>Speed:</b> top-bar buttons or <kbd>−</kbd>/<kbd>=</kbd> set ½×, 1×, 1.5× or 2×; <kbd>P</kbd> pauses, <kbd>H</kbd> opens the Field Guide, <kbd>M</kbd> mutes.</div>
+            <div class="how-row"><b>Touch:</b> tap to select and command, drag to pan, tap or drag the tactical map to jump. All Army, Attack Move, Stop, Base View and every mission/guide button are finger-sized.</div>
+          </div>
+          <div class="actions">
+            <a class="play" href="https://dong-xiao.github.io/crimson-perimeter/">Play Crimson Perimeter <small>→</small></a>
+            <span class="url">dong-xiao.github.io/crimson-perimeter/</span>
+          </div>
+        </div>
+      </article>
     </main>
 
     <section class="note" aria-label="Using this arcade guide">
       <h3>Start here, then explore</h3>
       <div class="note-grid">
         <div class="note-col"><b>Pick a door</b>Each card opens the game directly in this tab. The big gold button is the entry point; every game has its own title screen or flight planner waiting on the other side.</div>
-        <div class="note-col"><b>Read the in-game guide</b>Press <kbd>H</kbd> in any game for its full manual — Strategy for Steel Bastion, Field Guide for Brambleguard and Halcyon Skies. The game freezes while you read.</div>
-        <div class="note-col"><b>Built for iPad</b>All three play with keyboard, mouse or fingers. Steel Bastion has sliding D-pads for solo and two-player touch co-op; Brambleguard is tap-to-plant with a scrollable field guide; Halcyon Skies has a visual touch yoke, multi-touch throttle and a touch-friendly flight planner.</div>
+        <div class="note-col"><b>Read the in-game guide</b>Every game has its full manual behind <kbd>H</kbd> or a Field Guide / Guide button — Strategy for Steel Bastion and Field Guide for Brambleguard, Halcyon Skies and Crimson Perimeter. The game freezes while you read.</div>
+        <div class="note-col"><b>Built for iPad</b>All four play with keyboard, mouse or fingers. Steel Bastion has sliding D-pads for solo and two-player touch co-op; Brambleguard is tap-to-plant with a scrollable field guide; Halcyon Skies has a visual touch yoke, multi-touch throttle and a touch-friendly flight planner; Crimson Perimeter is a full touch RTS with tap-to-command units, drag-pan, a finger-sized command deck and ½×–2× speed control.</div>
       </div>
     </section>
 
     <footer>
-      <a href="https://dong-xiao.github.io/steel-bastion/">Steel Bastion</a> · <a href="https://dong-xiao.github.io/brambleguard/">Brambleguard</a> · <a href="https://dong-xiao.github.io/halcyon-skies/">Halcyon Skies</a><br>
+      <a href="https://dong-xiao.github.io/steel-bastion/">Steel Bastion</a> · <a href="https://dong-xiao.github.io/brambleguard/">Brambleguard</a> · <a href="https://dong-xiao.github.io/halcyon-skies/">Halcyon Skies</a> · <a href="https://dong-xiao.github.io/crimson-perimeter/">Crimson Perimeter</a><br>
       THE ARCADE — AN ORIGINAL COLLECTION. NO THIRD-PARTY GAME ASSETS OR TRADEMARKS ARE USED.
     </footer>
   </div>
